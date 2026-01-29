@@ -7,10 +7,7 @@ import time
 # -----------------------------
 st.set_page_config(page_title="🌫️ Live Pollution Dashboard", layout="wide")
 st.title("🌫️ Live Pollution Dashboard")
-st.markdown("""
-This dashboard shows **real-time pollution metrics** using your Air Quality CSV dataset.
-Metrics update live, along with charts and a recent table of data.
-""")
+
 
 # -----------------------------
 # Load Dataset
